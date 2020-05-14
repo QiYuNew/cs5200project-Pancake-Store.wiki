@@ -1,0 +1,3 @@
+This is the UML class diagram we designed for the pancake store. There are 4 users whose relationship with Person is generalization. The relationship between Customer and Order is One to Many, also composition. The relationship between Employee and MakingOrder is One to Many, also aggregation. The relationship between Order and MakingOrder is One to One. The relationship between Pancake and Drink to Order is aggregation. There is a Many to Many relationship between Store and Position. There is a self reference for Table "SelfR". Also we have a User to User relationship which can be found in our Admin webpage.
+
+![UML](images/uml.png)
